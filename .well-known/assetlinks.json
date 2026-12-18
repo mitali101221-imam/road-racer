@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.mitalicyber.roadracer",
-    "sha256_cert_fingerprints": ["68:76:C4:C5:0C:A2:FC:41:4C:E1:28:D7:BC:57:BC:A4:69:59:DB:79:56:48:43:D6:E7:51:34:EE:C4:92:EF:87"]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.mitalicyber.roadracer",
+        "sha256_cert_fingerprints": ["6D:E1:F9:E2:B0:EE:A3:10:09:36:7D:DF:B1:17:62:2C:6D:ED:21:78:95:20:98:3B:F2:F1:C9:21:E9:09:7E:A6"]
+      }
+    }]
